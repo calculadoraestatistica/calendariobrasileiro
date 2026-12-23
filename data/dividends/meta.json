@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:44:20Z",
+  "updated_at": "2026-12-23T21:47:49Z",
   "source": "statusinvest.com.br (B3/CVM)",
   "years": [
     2007,
@@ -27,5 +27,5 @@
   ],
   "total_events": 16064,
   "recent_events": 621,
-  "provisioned": 8
+  "provisioned": 0
 }
